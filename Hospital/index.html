@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hospital</h1>
+    <p>Compassionate Care &amp; Outpatient Services</p>
+  </header>
+
+  <nav class="nav-bar">
+    <a href="#services">Services</a>
+    <a href="#departments">Departments</a>
+    <a href="#booking">Book Appointment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="container">
+    <section id="services" class="card">
+      <h2>Patient Services</h2>
+      <ul>
+        <li>General Consultation &amp; Checkups</li>
+        <li>Laboratory &amp; Diagnostic Tests</li>
+        <li>24/7 Emergency &amp; Triage Care</li>
+      </ul>
+    </section>
+
+    <section id="departments" class="card">
+      <h2>Departments</h2>
+      <p>Internal Medicine, Pediatrics, Cardiology, and Outpatient Care.</p>
+    </section>
+
+    <section id="booking" class="card">
+      <h2>Book an Appointment</h2>
+      <form action="/book" method="POST" class="booking-form">
+        <label for="patientName">Patient Full Name</label>
+        <input type="text" id="patientName" name="patientName" placeholder="e.g., Juan Dela Cruz" required />
+
+        <label for="doctor">Choose Doctor</label>
+        <select id="doctor" name="doctor" required>
+          <option value="Dr. G. Mape (Internal Medicine)">Dr. G. Mape — Internal Medicine</option>
+          <option value="Dr. N. Dubpilas (Pediatrics)">Dr. N. Dubpilas — Pediatrics</option>
+          <option value="Dr. S. Bensay (Cardiology)">Dr. S. Bensay — Cardiology</option>
+          <option value="Dr. A. Yebra (General Consultation)">Dr. A. Yebra — General Consultation</option>
+        </select>
+
+        <label for="visitDate">Preferred Date</label>
+        <input type="date" id="visitDate" name="visitDate" required />
+
+        <label for="symptoms">What Are You Feeling? (Symptoms / Description)</label>
+        <textarea
+          id="symptoms"
+          name="symptoms"
+          rows="4"
+          placeholder="Describe what you are feeling, how long it has lasted, or any symptoms..."
+          required
+        ></textarea>
+
+        <button type="submit">Confirm Appointment</button>
+      </form>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Front Desk: (09) 1234-5678 | Hours: Open 24 Hours</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Hospital. All rights reserved.</p>
+  </footer>
+</body>
+</html>

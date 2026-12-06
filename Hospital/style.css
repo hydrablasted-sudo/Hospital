@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #fff5f5;
+  color: #2b1414;
+}
+
+.site-header {
+  background-color: #b91c1c;
+  color: #ffffff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.nav-bar {
+  background-color: #991b1b;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 0.75rem 1rem;
+}
+
+.nav-bar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(185, 28, 28, 0.08);
+}
+
+.card h2 {
+  color: #b91c1c;
+  margin-bottom: 0.75rem;
+}
+
+.card ul {
+  padding-left: 1.25rem;
+}
+
+.booking-form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.booking-form label {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #7f1d1d;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 0.6rem;
+  border: 1px solid #fca5a5;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #2b1414;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: 2px solid #dc2626;
+  border-color: #dc2626;
+}
+
+.booking-form textarea {
+  resize: vertical;
+}
+
+.booking-form button {
+  margin-top: 0.5rem;
+  padding: 0.7rem 1rem;
+  background-color: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background-color: #991b1b;
+}
+
+.confirmation {
+  padding: 0.9rem 1rem;
+  background-color: #fef2f2;
+  border-left: 4px solid #dc2626;
+  color: #7f1d1d;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.symptom-box {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background-color: #fff5f5;
+  border: 1px solid #fecaca;
+  border-radius: 5px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #b91c1c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1.25rem;
+  color: #7f1d1d;
+  font-size: 0.9rem;
+}
